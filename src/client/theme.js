@@ -1,0 +1,1 @@
+try{const theme=localStorage.getItem('mursung-theme');document.documentElement.dataset.theme=theme==='light'||theme==='dark'?theme:window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}catch{}

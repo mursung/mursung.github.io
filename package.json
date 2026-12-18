@@ -1,0 +1,28 @@
+{
+  "name": "mursung-space",
+  "version": "1.0.0",
+  "description": "Personal website and local-first Markdown publishing studio",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "studio": "node scripts/start-studio.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test scripts/test/*.test.mjs",
+    "publish": "node scripts/publish.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.2",
+    "sanitize-html": "^2.19.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

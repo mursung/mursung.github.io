@@ -1,0 +1,9 @@
+{
+  "name": "mursung",
+  "title": "Mursung Space",
+  "description": "个人主页、技术博客、开源项目与探索记录。",
+  "url": "https://mursung.github.io",
+  "repository": "https://github.com/mursung/mursung.github.io",
+  "publishBranch": "main",
+  "language": "zh-CN"
+}
