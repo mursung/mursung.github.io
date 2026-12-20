@@ -20,7 +20,7 @@ try {
 } catch {}
 
 if (running) {
-  const url = `http://127.0.0.1:${running.port}/studio/#token=${running.token}`;
+  const url = `http://127.0.0.1:${running.port}/studio/login?token=${running.token}`;
   console.log(`Studio is already running.\n${url}`);
   if (!process.env.STUDIO_NO_OPEN) {
     const [command, args] = process.platform === 'win32'
