@@ -8,7 +8,7 @@ cover: "/media/space-cover.svg"
 repository: "https://github.com/mursung/mursung.github.io"
 demo: "https://mursung.github.io"
 status: "持续维护"
-featured: true
+featured: false
 draft: false
 ---
 
